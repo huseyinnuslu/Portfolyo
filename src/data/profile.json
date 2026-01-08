@@ -1,0 +1,73 @@
+{
+  "name": "Hüseyin USLU",
+  "email": "huseeyinuslu@gmail.com",
+  "phone": "+90 534 342 67 37",
+  "location": "İstanbul, Türkiye",
+  "titleTR": "Full Stack Geliştirici",
+  "titleEN": "Full Stack Developer",
+  "bioTR": "Bilgisayar Mühendisliği Öğrencisi & Full Stack Geliştirici",
+  "bioEN": "Computer Engineering Student & Full Stack Developer",
+  "aboutDescTR": "Merhaba! Ben Hüseyin, İstanbul Rumeli Üniversitesi Bilgisayar Mühendisliği 3. sınıf öğrencisiyim. Okulda öğrendiğim teorik bilgileri gerçek projelerle birleştirmeyi seviyorum. 2025 yazında Full Stack stajı yaptıktan sonra web geliştirme dünyası beni içine çekti; bir işin hem arka planındaki mantığı kurmak hem de kullanıcıya dokunan arayüzünü tasarlamak gerçekten keyifli. Şu sıralar vaktimi yeni teknolojiler deneyerek ve projelerimi geliştirmeye çalışarak geçiriyorum.",
+  "aboutDescEN": "Hello! I am Huseyin, a 3rd-year Computer Engineering student at Istanbul Rumeli University. I love combining theoretical knowledge with real-world projects. After completing my Full Stack internship in Summer 2025, I was drawn into the world of web development; building the logic in the background and designing the user-facing interface is truly enjoyable. Currently, I spend my time exploring new technologies and improving my projects.",
+  "avatar": "/assets/huso.jpeg",
+  "cvFile": "/cv_eng.pdf",
+  "social": {
+    "github": "https://github.com/huseyinnuslu",
+    "linkedin": "https://www.linkedin.com/in/h%C3%BCseyin-uslu-a24743239/",
+    "twitter": "https://x.com/whosayiin"
+  },
+  "education": [
+    {
+      "school": "İstanbul Rumeli Üniversitesi",
+      "degreeTR": "Bilgisayar Mühendisliği",
+      "degreeEN": "Computer Engineering",
+      "dateTR": "2021 - Günümüz",
+      "dateEN": "2021 - Present",
+      "descTR": "Web Teknolojileri ve VTYS derslerine özellikle yoğunlaşıyorum; çünkü bir projenin hem backend hem de frontend süreçlerini uçtan uca yönetmeyi, işin mutfağında olmayı seviyorum.",
+      "descEN": "I focus particularly on Web Technologies and DBMS courses because I love managing a project's backend and frontend processes end-to-end and being involved in the core of the work."
+    }
+  ],
+  "experience": [
+    {
+      "company": "Fol Yazılım A.Ş. AR-GE Merkezi",
+      "roleTR": "Stajyer Yazılımcı",
+      "roleEN": "Software Intern",
+      "dateTR": "Yaz 2024",
+      "dateEN": "Summer 2024",
+      "descTR": "Backend tarafında Python ve OpenCV ile OCR (belge tarama) sistemini kurdum; frontend tarafında ise Angular ile bu süreci kullanıcı dostu bir arayüze dönüştürdüm.",
+      "descEN": "I built an OCR (document scanning) system using Python and OpenCV on the backend, and transformed this process into a user-friendly interface using Angular on the frontend."
+    }
+  ],
+  "hobbies": [
+    {
+      "nameTR": "Kodlama",
+      "nameEN": "Coding",
+      "icon": "FaCode"
+    },
+    {
+      "nameTR": "Futbol",
+      "nameEN": "Football",
+      "icon": "FaFutbol"
+    },
+    {
+      "nameTR": "Seyahat",
+      "nameEN": "Travel",
+      "icon": "FaPlane"
+    },
+    {
+      "nameTR": "Tiyatro Oyunculuğu",
+      "nameEN": "Theater Acting",
+      "icon": "FaTheaterMasks"
+    },
+    {
+      "nameTR": "Dil Öğrenmek",
+      "nameEN": "Learning Languages",
+      "icon": "FaLanguage"
+    },
+    {
+      "nameTR": "Müzik Dinlemek",
+      "nameEN": "Listening to Music",
+      "icon": "FaMusic"
+    }
+  ]
+}

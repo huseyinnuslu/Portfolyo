@@ -1,0 +1,177 @@
+/* src/styles/Contact.css */
+
+.contact-container {
+  display: flex;
+  gap: 50px;
+  background-color: var(--card-bg);
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+  border: 1px solid var(--border-color);
+}
+
+/* Sol Taraf */
+.contact-info {
+  flex: 1;
+  padding-right: 20px;
+  border-right: 1px solid var(--border-color);
+}
+
+.contact-info h3 {
+  color: var(--primary-color);
+  margin-bottom: 15px;
+}
+
+.contact-info p {
+  color: var(--text-color);
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.info-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+  color: var(--text-color);
+}
+
+.info-item .icon {
+  color: var(--primary-color);
+  font-size: 1.3rem;
+}
+
+/* Social Links in Contact */
+.contact-social {
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid var(--border-color);
+}
+
+/* Sağ Taraf - Form */
+.contact-form {
+  flex: 1.5;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 8px;
+  color: var(--text-color);
+  font-weight: 500;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  border-radius: 5px;
+  font-family: inherit;
+  transition: border-color 0.3s;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+}
+
+/* Hata Durumları */
+.error-border {
+  border-color: #ef4444 !important;
+}
+
+.error-text {
+  color: #ef4444;
+  font-size: 0.85rem;
+  margin-top: 5px;
+  display: block;
+}
+
+/* --- YENİ MODERN BİLDİRİM STİLİ (BURASI DEĞİŞTİ) --- */
+.success-msg {
+  position: fixed;
+  /* Sayfadan bağımsız hareket etsin */
+  top: 90px;
+  /* Navbar'ın altında kalsın diye biraz boşluk */
+  right: 20px;
+  /* Sağdan boşluk */
+  background-color: #10B981;
+  /* Canlı yeşil */
+  color: white;
+  padding: 16px 24px;
+  border-radius: 12px;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-weight: 600;
+  font-size: 1rem;
+  z-index: 9999;
+  /* Her şeyin üstünde dursun */
+  animation: slideIn 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  /* Yaylanma efekti */
+  border-left: 5px solid #064e3b;
+  /* Sol tarafa koyu şerit */
+}
+
+/* Kayarak Gelme Animasyonu */
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+    /* Ekranın sağ dışından başla */
+    opacity: 0;
+  }
+
+  to {
+    transform: translateX(0);
+    /* Yerine gel */
+    opacity: 1;
+  }
+}
+
+.submit-btn {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border: none;
+  font-size: 1rem;
+}
+
+.submit-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .contact-info {
+    border-right: none;
+    border-bottom: 1px solid var(--border-color);
+    padding-bottom: 30px;
+    padding-right: 0;
+  }
+
+  /* Mobilde bildirim ortada çıksın */
+  .success-msg {
+    width: 90%;
+    right: 5%;
+    left: 5%;
+    top: 20px;
+    justify-content: center;
+  }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "categoryTR": "Frontend",
+    "categoryEN": "Frontend",
+    "items": [
+      {
+        "name": "React.js",
+        "level": 60,
+        "icon": "FaReact"
+      },
+      {
+        "name": "JavaScript",
+        "level": 60,
+        "icon": "IoLogoJavascript"
+      },
+      {
+        "name": "CSS3/SCSS",
+        "level": 90,
+        "icon": "FaCss3Alt"
+      },
+      {
+        "name": "Angular",
+        "level": 80,
+        "icon": "FaAngular"
+      }
+    ]
+  },
+  {
+    "categoryTR": "Backend & Veritabanı",
+    "categoryEN": "Backend & Database",
+    "items": [
+      {
+        "name": "Python",
+        "level": 85,
+        "icon": "FaPython"
+      },
+      {
+        "name": "SQL",
+        "level": 80,
+        "icon": "SiMysql"
+      },
+      {
+        "name": "C/C++",
+        "level": 75,
+        "icon": "SiCplusplus"
+      },
+      {
+        "name": "Java",
+        "level": 80,
+        "icon": "FaJava"
+      },
+      {
+        "name": "OpenCV",
+        "level": 60,
+        "icon": "SiOpencv"
+      }
+    ]
+  },
+  {
+    "categoryTR": "Araçlar & Diğer",
+    "categoryEN": "Tools & Others",
+    "items": [
+      {
+        "name": "Git & GitHub",
+        "level": 70,
+        "icon": "FaGithub"
+      },
+      {
+        "name": "VS Code",
+        "level": 85,
+        "icon": "VscVscode"
+      },
+      {
+        "name": "Android Studio",
+        "level": 50,
+        "icon": "SiAndroidstudio"
+      }
+    ]
+  }
+]

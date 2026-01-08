@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "projects": "Projects",
+    "contact": "Contact"
+  },
+  "hero": {
+    "greeting": "Hi, I'm",
+    "downloadCV": "Download CV",
+    "scroll": "Scroll Down"
+  },
+  "buttons": {
+    "viewProject": "View Project",
+    "sourceCode": "Source Code"
+  },
+  "about": {
+    "title": "About Me",
+    "whoAmI": "Who Am I?",
+    "experience": "Experience",
+    "education": "Education",
+    "hobbies": "Interests & Hobbies",
+    "yearsExp": "Years Exp.",
+    "projects": "Projects"
+  },
+  "skills": {
+    "title": "Skills",
+    "description": "My technical skills and competencies"
+  },
+  "projects": {
+    "title": "Projects",
+    "all": "All",
+    "viewDetails": "View Details"
+  },
+  "contact": {
+    "title": "Contact",
+    "getInTouch": "Get In Touch",
+    "description": "Feel free to contact me regarding questions about my projects, suggestions, or potential work opportunities.",
+    "form": {
+      "name": "Full Name",
+      "namePlaceholder": "Your Name...",
+      "email": "Email",
+      "emailPlaceholder": "example@mail.com",
+      "subject": "Subject",
+      "subjectPlaceholder": "Subject of your message...",
+      "message": "Message",
+      "messagePlaceholder": "Type your message here...",
+      "submit": "Send Message"
+    },
+    "errors": {
+      "nameRequired": "Name is required",
+      "emailRequired": "Email is required",
+      "emailInvalid": "Please enter a valid email address",
+      "subjectRequired": "Subject is required",
+      "messageRequired": "Message is required"
+    },
+    "successMessage": "Message sent successfully!"
+  },
+  "modal": {
+    "technologies": "Technologies Used",
+    "viewCode": "View Code",
+    "liveDemo": "Live Demo",
+    "close": "Close"
+  },
+  "footer": {
+    "rights": "All rights reserved.",
+    "madeWith": "Made with React & Vite"
+  }
+}

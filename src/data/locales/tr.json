@@ -1,0 +1,70 @@
+{
+  "nav": {
+    "home": "Ana Sayfa",
+    "about": "Hakkımda",
+    "skills": "Yetenekler",
+    "projects": "Projeler",
+    "contact": "İletişim"
+  },
+  "hero": {
+    "greeting": "Merhaba, Ben",
+    "downloadCV": "CV İndir",
+    "scroll": "Aşağı Kaydır"
+  },
+  "buttons": {
+    "viewProject": "Projeyi İncele",
+    "sourceCode": "Kaynak Kod"
+  },
+  "about": {
+    "title": "Hakkımda",
+    "whoAmI": "Ben Kimim?",
+    "experience": "Deneyim",
+    "education": "Eğitim",
+    "hobbies": "İlgi Alanları & Hobiler",
+    "yearsExp": "Yıl Deneyim",
+    "projects": "Proje"
+  },
+  "skills": {
+    "title": "Yetenekler",
+    "description": "Teknik becerilerim ve yetkinliklerim"
+  },
+  "projects": {
+    "title": "Projeler",
+    "all": "Tümü",
+    "viewDetails": "Detayları Gör"
+  },
+  "contact": {
+    "title": "İletişim",
+    "getInTouch": "Bana Ulaşın",
+    "description": "Projelerimle ilgili sorularınız, önerileriniz veya potansiyel çalışma imkanları için bana ulaşabilirsiniz.",
+    "form": {
+      "name": "Ad Soyad",
+      "namePlaceholder": "Adınız...",
+      "email": "E-posta",
+      "emailPlaceholder": "ornek@mail.com",
+      "subject": "Konu",
+      "subjectPlaceholder": "Mesajınızın konusu...",
+      "message": "Mesajınız",
+      "messagePlaceholder": "Mesajınızı buraya yazın...",
+      "submit": "Gönder"
+    },
+    "errors": {
+      "nameRequired": "Ad soyad gereklidir",
+      "emailRequired": "E-posta gereklidir",
+      "emailInvalid": "Geçerli bir e-posta adresi giriniz",
+      "subjectRequired": "Konu gereklidir",
+      "messageRequired": "Mesaj gereklidir"
+    },
+    "successMessage": "Mesajınız başarıyla gönderildi!"
+  },
+  "modal": {
+    "technologies": "Kullanılan Teknolojiler",
+    "viewCode": "Kaynak Kod",
+    "liveDemo": "Canlı Demo",
+    "close": "Kapat"
+  },
+  "footer": {
+    "rights": "Tüm hakları saklıdır.",
+    "madeWith": "React & Vite ile yapıldı"
+  }
+}

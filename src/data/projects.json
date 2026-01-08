@@ -1,0 +1,80 @@
+[
+  {
+    "id": 1,
+    "titleTR": "SHAKERIA- Kokteyl Uygulaması",
+    "titleEN": "SHAKERIA - Cocktail Application",
+    "descriptionTR": "Java kullanılarak geliştirilen Shakeria, nesne yönelimli programlama prensiplerine dayalı bir masaüstü kokteyl uygulamasıdır.",
+    "descriptionEN": "Developed using Java, Shakeria is a desktop cocktail application based on object-oriented programming principles.",
+    "image": "/assets/shakeria.jpg",
+    "technologies": ["Java", "Java Swing", "OOP"],
+    "category": "Full Stack",
+    "githubUrl": "https://github.com/huseyinnuslu/SHAKERIA--Kokteyl-Uygulamas-",
+    "demoUrl": null,
+    "isFeatured": true
+  },
+  {
+    "id": 2,
+    "titleTR": "Document Scanner",
+    "titleEN": "Document Scanner",
+    "descriptionTR": "Document Scanner, Python ve OpenCV kullanılarak geliştirilmiş bir belge tarama uygulamasıdır. Proje; kenar tespiti, perspektif düzeltme, görüntü iyileştirme ve OCR ile metin çıkarma işlemlerini kapsar. Taratılan belgeler PDF formatında kaydedilir ve web arayüzü ile kullanıcı etkileşimi sağlanır.",
+    "descriptionEN": "Document Scanner is a document scanning application developed using Python and OpenCV. The project covers edge detection, perspective correction, image enhancement, and text extraction via OCR. Scanned documents are saved in PDF format, and user interaction is provided through a web interface.",
+    "image": "/assets/scanner.png",
+    "technologies": ["Python", "HTML5", "CSS3", "OpenCV", "Tesseract OCR", "Flask", "JavaScript"],
+    "category": "Full Stack",
+    "githubUrl": "https://github.com/huseyinnuslu/Document-Scanner",
+    "demoUrl": null,
+    "isFeatured": true
+  },
+  {
+    "id": 3,
+    "titleTR": "Etkileşimli Evet / Hayır Buton Animasyonu",
+    "titleEN": "Interactive Yes / No Button Animation",
+    "descriptionTR": "HTML, CSS ve JavaScript kullanılarak geliştirilmiş etkileşimli bir web animasyonudur. Kullanıcı her “Hayır” butonuna bastığında “Evet” butonu büyür ve eğlenceli bir kullanıcı deneyimi sunar. Proje, DOM manipülasyonu ve dinamik arayüz davranışlarını göstermektedir.",
+    "descriptionEN": "An interactive web animation developed using HTML, CSS, and JavaScript. Whenever the user clicks the 'No' button, the 'Yes' button expands, offering a fun user experience. The project demonstrates DOM manipulation and dynamic interface behaviors.",
+    "image": "/assets/lover.png",
+    "technologies": ["HTML5", "CSS3", "JavaScript"],
+    "category": "Frontend",
+    "githubUrl": "https://github.com/huseyinnuslu",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+ {
+    "id": 4,
+    "titleTR": "RumeliCare - SQL Tabanlı Hastane Veri Yönetim Sistemi",
+    "titleEN": "RumeliCare - SQL Based Hospital Data Management System",
+    "descriptionTR": "Hasta kayıtlarından randevu takibine kadar hastane süreçlerini simüle eden, SQL tabanlı bir veritabanı projesi. Doktor-hasta ilişkileri ve tıbbi kayıtların güvenli ve tutarlı bir şekilde saklanması için optimize edilmiş bir veri mimarisi tasarlandı. Proje, karmaşık SQL sorguları ile veri manipülasyonu ve raporlama yeteneklerini içerir.",
+    "descriptionEN": "An SQL-based database project simulating hospital processes from patient records to appointment tracking. An optimized data architecture was designed to securely and consistently store doctor-patient relationships and medical records. The project includes data manipulation and reporting capabilities using complex SQL queries.",
+    "image": "/assets/rumelicare.png",
+    "technologies": ["SQL", "Data Modeling"],
+    "category": "Backend",
+    "githubUrl": "https://github.com/huseyinnuslu",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+  {
+    "id": 5,
+    "titleTR": "8086 Mikroişlemci Tabanlı Dijital Saat",
+    "titleEN": "8086 Microprocessor Based Digital Clock",
+    "descriptionTR": "Assembly dili ve emu8086 emülatörü kullanılarak kodlanmış, çalışan bir dijital saat projesi. Bilgisayar donanımıyla doğrudan etkileşime giren komutlar kullanılarak saat, dakika ve saniye sayacı oluşturulmuştur. Düşük seviyeli bellek yönetimi ve mantıksal döngülerle zaman akışı simüle edilmiştir.",
+    "descriptionEN": "A functional digital clock project coded using Assembly language and the emu8086 emulator. Hour, minute, and second counters were created using commands that interact directly with computer hardware. Time flow is simulated through low-level memory management and logical loops.",
+    "image": "/assets/saat.png",
+    "technologies": ["Assembly Language (x86)"],
+    "category": "Backend",
+    "githubUrl": "https://github.com/huseyinnuslu",
+    "demoUrl": null,
+    "isFeatured": false
+  },
+  {
+    "id": 6,
+    "titleTR": "Afet Lojistiğinde Rota Optimizasyonu: Dijkstra ve A Analizi",
+    "titleEN": "Route Optimization in Disaster Logistics: Dijkstra and A Analysis",
+    "descriptionTR": "6 Şubat Kahramanmaraş depremi referans alınarak, afet durumlarında yardım ekiplerinin en hızlı ulaşımını sağlamak amacıyla geliştirilmiş bir rota optimizasyon projesidir. Gerçek coğrafi veriler (OpenStreetMap) üzerinde, yıkılan yollar dinamik engeller olarak modellenmiştir. Projede Dijkstra ve A (A-Star)* graf algoritmaları karşılaştırmalı olarak uygulanmış; A* algoritmasının hedef odaklı sezgisel yaklaşımıyla, klasik yöntemlere göre 2 kat daha hızlı sonuç verdiği (0.02 sn vs 0.05 sn) test senaryolarıyla kanıtlanmıştır.",
+    "descriptionEN": "A route optimization project developed with reference to the February 6 Kahramanmaraş earthquake, aiming to ensure the fastest transportation for relief teams in disaster situations. Using real geographic data (OpenStreetMap), collapsed roads were modeled as dynamic obstacles. Dijkstra and A* (A-Star) graph algorithms were applied comparatively; it was proven that the A* algorithm yielded results 2 times faster (0.02 sec vs 0.05 sec) than classical methods due to its goal-oriented heuristic approach.",
+    "image": "/assets/deprem.png",
+    "technologies": ["Python", "Graph Algorithms", "OpenStreetMap Data"],
+    "category": "Backend",
+    "githubUrl": "https://github.com/huseyinnuslu",
+    "demoUrl": null,
+    "isFeatured": false
+  }
+]
